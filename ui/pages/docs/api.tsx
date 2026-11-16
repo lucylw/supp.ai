@@ -545,10 +545,10 @@ export default class ApiDocs extends React.PureComponent {
                     <p>
                         SUPP.AI's API is free to use, provided you comply with
                         the{" "}
-                        <a href="https://api.semanticscholar.org/supp/legal/">
-                            Semantic Scholar Dataset License Agreement
-                        </a>
-                        .
+                        <a href="https://creativecommons.org/licenses/by-nc/4.0/">
+                            license
+                        </a>{" "}
+                        (CC BY-NC 4.0).
                     </p>
                     <h2>Endpoints</h2>
                     <p>

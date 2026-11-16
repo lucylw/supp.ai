@@ -3,6 +3,12 @@
 An application that lets end users quickly search for and discover interactions
 between supplements and pharmaceuticals.
 
+## License
+
+The code in this repository is licensed under the [Apache 2.0 License](LICENSE).
+The supp.ai dataset is licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
 ## Getting Started
 
 Fist, set your [Algolia Admin API key](https://www.algolia.com/apps/PEUZR5B1FW/api-keys/all):

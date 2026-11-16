@@ -12,7 +12,13 @@ import nickImg from "./images/nick.jpg";
 import waleedImg from "./images/waleed.jpg";
 import orenImg from "./images/oren.jpg";
 
-const authors = [
+interface Author {
+    name: string;
+    url?: string;
+    img: string;
+}
+
+const authors: Author[] = [
     {
         name: "Lucy Lu Wang",
         url: "https://llwang.net/",
@@ -20,7 +26,6 @@ const authors = [
     },
     {
         name: "Oyvind Tafjord",
-        url: "https://allenai.org/team/oyvindt/",
         img: oyvindImg
     },
     {
@@ -55,7 +60,6 @@ const authors = [
     },
     {
         name: "Oren Etzioni",
-        url: "https://allenai.org/team/orene/",
         img: orenImg
     }
 ];
@@ -64,9 +68,9 @@ export const AuthorList = () => (
     <React.Fragment>
         <p>SUPP.AI is developed by the following team:</p>
         <List>
-            {authors.map(author => (
-                <ListItem key={author.name}>
-                    <ExternalLink href={author.url}>
+            {authors.map(author => {
+                const content = (
+                    <React.Fragment>
                         <ProfileImg
                             src={author.img}
                             width="130"
@@ -74,9 +78,18 @@ export const AuthorList = () => (
                             alt={author.name}
                         />
                         {author.name}
-                    </ExternalLink>
-                </ListItem>
-            ))}
+                    </React.Fragment>
+                );
+                return (
+                    <ListItem key={author.name}>
+                        {author.url ? (
+                            <ExternalLink href={author.url}>{content}</ExternalLink>
+                        ) : (
+                            <span>{content}</span>
+                        )}
+                    </ListItem>
+                );
+            })}
         </List>
     </React.Fragment>
 );
@@ -99,7 +112,8 @@ const ListItem = styled.li`
     margin: ${({ theme }) => theme.spacing.sm};
     text-align: center;
 
-    a {
+    a,
+    span {
         display: block;
     }
 `;

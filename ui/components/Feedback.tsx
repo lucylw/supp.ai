@@ -14,7 +14,7 @@ export const Feedback = ({ className }: { className?: string }) => (
             Help us improve <strong>supp.ai</strong>, we'd love to hear your
             feedback:
         </span>{" "}
-        <ExternalLink href="mailto:supp-ai-feedback@allenai.org">
+        <ExternalLink href="mailto:lucylw@uw.edu">
             Submit Feedback
         </ExternalLink>
     </div>

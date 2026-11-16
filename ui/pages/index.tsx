@@ -80,10 +80,14 @@ export default class Home extends React.PureComponent<Props> {
                     <H2>Data & API</H2>
                     <p>
                         Our dataset is public and available for download{" "}
-                        <a href="https://api.semanticscholar.org/supp/legal/">
+                        <a href="https://storage.googleapis.com/uw-supp-ai-data/20211020_01.tar.gz">
                             here
-                        </a>
-                        . An API is also available <a href="docs/api">here</a>{" "}
+                        </a>{" "}
+                        under the{" "}
+                        <a href="https://creativecommons.org/licenses/by-nc/4.0/">
+                            CC BY-NC 4.0
+                        </a>{" "}
+                        license. An API is also available <a href="docs/api">here</a>{" "}
                         for automated data access.
                     </p>
                 </Section>

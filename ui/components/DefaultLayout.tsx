@@ -2,7 +2,6 @@ import React from "react";
 import styled, { createGlobalStyle } from "styled-components";
 import { Header, HeaderTitle } from "@allenai/varnish/components/Header";
 import { Layout, Content } from "@allenai/varnish/components/Layout";
-import { Footer } from "@allenai/varnish/components/Footer";
 import Link from "next/link";
 import Head from "next/head";
 
@@ -75,7 +74,14 @@ export const DefaultLayout = ({
             <NeutralBackground>
                 <Centered>
                     <MaxWidth>
-                        <Footer />
+                        <footer>
+                            © Lucy Lu Wang.
+                            Dataset licensed under{" "}
+                            <a href="https://creativecommons.org/licenses/by-nc/4.0/">
+                                CC BY-NC 4.0
+                            </a>
+                            .
+                        </footer>
                     </MaxWidth>
                 </Centered>
             </NeutralBackground>
