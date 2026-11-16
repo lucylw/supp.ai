@@ -1,1 +1,3 @@
 .skiff/webapp.json
+.DS_Store
+.env
