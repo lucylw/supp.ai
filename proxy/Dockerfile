@@ -1,4 +1,4 @@
-FROM nginx:1.17.0-alpine
+FROM nginx:1.30.8-alpine
 
 COPY nginx.conf /etc/nginx/nginx.conf
 

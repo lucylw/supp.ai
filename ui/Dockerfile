@@ -1,4 +1,4 @@
-FROM node:14.15.1-alpine3.12
+FROM node:24-alpine
 
 WORKDIR /usr/local/src/skiff/app/ui/
 
