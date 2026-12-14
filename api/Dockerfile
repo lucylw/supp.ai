@@ -1,11 +1,15 @@
-FROM python:3.7.2
+FROM python:3.15.2-alpine
 
 # Setup a spot for the api code
 WORKDIR /usr/local/src/skiff/app/api
 
 # Install Python dependencies
 COPY requirements.txt .
-RUN pip install -r requirements.txt
+# Some dependencies (e.g. zope.interface) don't ship musl wheels and must be
+# compiled, so install build tools temporarily and remove them afterwards.
+RUN apk add --no-cache --virtual .build-deps gcc musl-dev \
+    && pip install --no-cache-dir -r requirements.txt \
+    && apk del .build-deps
 
 # Copy over the data that makes up the corpus
 WORKDIR /usr/local/data/skiff/
